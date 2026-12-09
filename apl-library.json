@@ -1,20 +1,20 @@
 {
-  "name": "mplhep",
-  "package": "mplhep",
-  "version": "1.0.0",
-  "title": "مكتبة mplhep — مكتبة mplhep للغة APL للغة APL",
-  "description": "مكتبة mplhep للغة APL. كلمات عربية للغة APL تلف حزمة mplhep.",
-  "entry": "mplhep_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mplhep"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mplhep"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mplhep"
+ "name": "mplhep",
+ "package": "mplhep",
+ "version": "1.0.0",
+ "title": "مكتبة mplhep للغة APL",
+ "description": "مكتبة mplhep للغة APL. كلمات عربية للغة APL تلف حزمة mplhep.",
+ "entry": "mplhep_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mplhep"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mplhep"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mplhep"
 }
